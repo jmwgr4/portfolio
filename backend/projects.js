@@ -60,6 +60,8 @@ document.querySelectorAll('.project-view-btn').forEach(btn => {
         const modalSite = document.getElementById('modal-site');
         if (card.dataset.site) {
             modalSite.href = card.dataset.site;
+            document.getElementById('modal-site-label').textContent = card.dataset.siteLabel || 'Play';
+            document.getElementById('modal-site-icon').className = card.dataset.siteIcon || 'fa-solid fa-play';
             modalSite.style.display = 'inline-flex';
         } else {
             modalSite.style.display = 'none';

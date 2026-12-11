@@ -45,6 +45,10 @@ CODING PROJECTS
    - Controls: WASD move, mouse look, left click shoot, right click scope, Space jump, R reload
    - Tech: Three.js, WebGL, JavaScript, HTML, CSS, GLB 3D models, Web Audio API
    - Play: https://final-projectt-five.vercel.app/ (no GitHub link)
+5. Voltline Storefront
+   - An e-commerce storefront for a small gadgets shop selling audio, charging and desk setup gear. Customers can browse the catalog, filter by collection (Audio, Charging, Desk Setup), sort by price, search the shop and use an account. Checkout is handled securely by Shopify.
+   - Tech: E-commerce, Shopify checkout, deployed on Vercel
+   - Visit: https://voltlinestorefront-mmyl.vercel.app/shop (no GitHub link)
 
 DESIGN WORK
 - Figma: Stillwater Email Design, a promotional email for a reusable water bottle concept (rose and maroon palette).
