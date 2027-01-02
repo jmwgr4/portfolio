@@ -8,7 +8,7 @@ const SYSTEM_PROMPT = `You are Mc Win's helpful assistant on his portfolio websi
 
 ABOUT
 - Name: Jun Mc Win G. Rollorata
-- Aspiring Computer Scientist, 4th-year Bachelor of Science in Computer Science student at Caraga State University, based in Butuan City, Philippines
+- Full-stack Developer and UI/Brand Designer, 4th-year Bachelor of Science in Computer Science student at Caraga State University, based in Butuan City, Philippines
 - High school: Taligaman National High School (graduated 2023)
 - Interests: gaming and game development, web and software development, algorithms and logic, SQL and data systems, network security, collaborative projects
 
